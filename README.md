@@ -1,7 +1,6 @@
 Machine Learning Programs
 
 About
-
 This repository contains various Machine Learning programs implemented using Python. These programs demonstrate different ML concepts, algorithms, data preprocessing techniques, and model evaluation methods.
 
 Objectives
@@ -68,3 +67,5 @@ Learning Outcome
 
 This repository helps beginners understand and practice Machine Learning algorithms through practical Python implementations.
 
+Author 
+K.Indumathi
